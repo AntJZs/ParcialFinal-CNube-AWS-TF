@@ -688,7 +688,7 @@ Fuentes principales: Gartner, Synergy Research Group, AWS Academy, AWS Certifica
   }
 
   function updateControls() {
-    slideCount.textContent = \`\$\{currentIndex + 1\} / \$\{sections.length\}\`;
+    slideCount.textContent = \`${currentIndex + 1} / \${sections.length}\`;
     prevButton.disabled = currentIndex === 0;
     nextButton.disabled = currentIndex === sections.length - 1;
     prevButton.style.opacity = prevButton.disabled ? '.5' : '1';
