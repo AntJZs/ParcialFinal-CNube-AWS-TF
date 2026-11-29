@@ -108,7 +108,7 @@ box-shadow:0 14px 36px rgba(0,0,0,.28)}
 <p class="lead"><strong style="color:white">Respuesta corta:</strong> para la mayoría de perfiles de infraestructura moderna, <span style="color:var(--aws);font-weight:800">AWS</span> ofrece un mercado mucho más amplio. Cisco sigue siendo la apuesta especializada para networking.</p>
 <div class="card" style="text-align:left;margin:0 auto 28px">
 <h3 style="text-align:center;margin-top:0">Integrantes</h3>
-<ul style="columns: 2;/* -webkit-columns:2; *//* column-gap:24px; */">
+<ul style="columns: 2;/* -webkit-columns:2; *//* column-gap:14px; */">
 <li>Antonio De León Jiménez</li>
 <li>María Camila Rodriguez Martínez</li>
 </ul><p style="">Trabajo presentado para <strong>Computación en la nube</strong>, grupo <strong>601</strong></p><hr style="color=#CCF;">
@@ -688,7 +688,7 @@ Fuentes principales: Gartner, Synergy Research Group, AWS Academy, AWS Certifica
   }
 
   function updateControls() {
-    slideCount.textContent = `${currentIndex + 1} / ${sections.length}`;
+    slideCount.textContent = `\${currentIndex + 1} / \${sections.length}`;
     prevButton.disabled = currentIndex === 0;
     nextButton.disabled = currentIndex === sections.length - 1;
     prevButton.style.opacity = prevButton.disabled ? '.5' : '1';
