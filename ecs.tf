@@ -97,9 +97,9 @@ resource "aws_ecs_service" "app" {
   }
 }
 
-# -----------------------------------------------------------------------------
-# Application Auto Scaling
-# -----------------------------------------------------------------------------
+
+
+
 resource "aws_appautoscaling_target" "ecs" {
   max_capacity       = var.scaling_max_size
   min_capacity       = var.scaling_min_size

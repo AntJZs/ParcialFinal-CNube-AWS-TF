@@ -1,5 +1,5 @@
 output "alb_dns_name" {
-  description = "Public DNS name of the ALB. Create a CNAME in your external DNS provider pointing your domain to this address."
+  description = "Public DNS name of the ALB."
   value       = aws_lb.app.dns_name
 }
 

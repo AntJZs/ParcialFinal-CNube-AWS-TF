@@ -17,14 +17,9 @@ variable "environment" {
 }
 
 variable "scaling_min_size" {
-  description = "Minimum number of ECS tasks (at least 2 required)"
+  description = "Minimum number of ECS tasks"
   type        = number
   default     = 2
-
-  validation {
-    condition     = var.scaling_min_size >= 2
-    error_message = "scaling_min_size must be at least 2."
-  }
 }
 
 variable "scaling_max_size" {
@@ -71,12 +66,6 @@ variable "container_port" {
   description = "Port exposed by the container"
   type        = number
   default     = 80
-}
-
-variable "domain_name" {
-  description = "Custom domain name"
-  type        = string
-  default     = "final.slac.space"
 }
 
 variable "existing_acm_certificate_arn" {

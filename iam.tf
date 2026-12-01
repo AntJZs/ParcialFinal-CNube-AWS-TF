@@ -1,6 +1,6 @@
-# -----------------------------------------------------------------------------
+
 # CodeBuild Service Role
-# -----------------------------------------------------------------------------
+
 resource "aws_iam_role" "codebuild" {
   name = "${local.name_prefix}-codebuild-role"
 
@@ -72,9 +72,9 @@ resource "aws_iam_role_policy" "codebuild" {
   })
 }
 
-# -----------------------------------------------------------------------------
+
 # CodePipeline Service Role
-# -----------------------------------------------------------------------------
+
 resource "aws_iam_role" "codepipeline" {
   name = "${local.name_prefix}-pipeline-role"
 
@@ -158,9 +158,9 @@ resource "aws_iam_role_policy" "codepipeline" {
   })
 }
 
-# -----------------------------------------------------------------------------
+
 # ECS Task Execution Role
-# -----------------------------------------------------------------------------
+
 resource "aws_iam_role" "ecs_execution" {
   name = "${local.name_prefix}-ecs-execution-role"
 

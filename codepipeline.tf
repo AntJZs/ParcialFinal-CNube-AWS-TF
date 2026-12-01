@@ -1,6 +1,6 @@
-# -----------------------------------------------------------------------------
-# S3 Artifact Bucket
-# -----------------------------------------------------------------------------
+
+3 Artifact Bucket
+
 resource "aws_s3_bucket" "artifacts" {
   bucket_prefix = "${local.name_prefix}-artifacts-"
   force_destroy = true
@@ -37,9 +37,9 @@ resource "aws_s3_bucket_public_access_block" "artifacts" {
   restrict_public_buckets = true
 }
 
-# -----------------------------------------------------------------------------
-# CodeConnections (GitHub Connection)
-# -----------------------------------------------------------------------------
+
+(GitHub Connection)
+
 resource "aws_codeconnections_connection" "github" {
   name          = "${local.name_prefix}-github"
   provider_type = "GitHub"
@@ -49,9 +49,9 @@ resource "aws_codeconnections_connection" "github" {
   }
 }
 
-# -----------------------------------------------------------------------------
-# SNS Topic for Manual Approval
-# -----------------------------------------------------------------------------
+
+
+
 resource "aws_sns_topic" "approval" {
   name = "${local.name_prefix}-approval-topic"
 
@@ -67,9 +67,9 @@ resource "aws_sns_topic_subscription" "approval" {
   endpoint  = var.approval_email
 }
 
-# -----------------------------------------------------------------------------
-# CodePipeline with Git Push Webhook Trigger
-# -----------------------------------------------------------------------------
+
+
+
 resource "aws_codepipeline" "pipeline" {
   name          = "${local.name_prefix}-pipeline"
   role_arn      = aws_iam_role.codepipeline.arn
